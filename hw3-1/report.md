@@ -1,9 +1,3 @@
-# 多項式抽象資料型態 (Polynomial ADT) 實作與效能分析報告
-
-> 本報告依照指定的循環鏈結串列版本 Programming Project 撰寫，使用 C++
-> `Polynomial` 類別、Circular Linked List、Header Node 與
-> Available-space List。報告保留參考檔案的第 1～6
-> 節架構，六個部分均完整列出。
 
 ------------------------------------------------------------------------
 
